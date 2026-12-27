@@ -1,0 +1,23 @@
+config-version: 1
+enabled: true
+source: "placeholder"
+placeholder: "%statistic_player_kills%"
+title: "TOP KILLS"
+subtitle: "&7Season Elimination Leaders"
+title-color: "#E62228"
+value-color: "#FFD263"
+header-icon: ""
+header-item: "NETHERITE_SWORD"
+header-item-scale: 1.0
+header-item-yaw: 10.0
+header-item-pitch: 4.0
+header-item-roll: 0.0
+icon: "<sprite:items:item/netherite_sword>"
+icon-width: 10
+format: "number"
+value-suffix: ""
+sorting: "descending"
+minimum-value: 0.0
+duration-seconds: 15
+theme:
+  preset: "crimson"

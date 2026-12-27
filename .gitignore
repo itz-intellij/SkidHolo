@@ -1,0 +1,5 @@
+github-status-bot/.env.example
+github-status-bot/format.
+build/
+.gradle/
+github-status-bot\

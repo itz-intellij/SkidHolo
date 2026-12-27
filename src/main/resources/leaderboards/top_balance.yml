@@ -1,0 +1,23 @@
+config-version: 1
+enabled: true
+source: "placeholder"
+placeholder: "%vault_eco_balance%"
+title: "TOP BALANCE"
+subtitle: "&7Wealthiest Players"
+title-color: "#4ADE80"
+value-color: "#A7F3D0"
+header-icon: ""
+header-item: "EMERALD"
+header-item-scale: 1.0
+header-item-yaw: 10.0
+header-item-pitch: 4.0
+header-item-roll: 0.0
+icon: "<sprite:items:item/emerald>"
+icon-width: 10
+format: "number"
+value-suffix: ""
+sorting: "descending"
+minimum-value: 0.0
+duration-seconds: 15
+theme:
+  preset: "emerald"

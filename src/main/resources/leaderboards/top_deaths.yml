@@ -1,0 +1,23 @@
+config-version: 1
+enabled: true
+source: "placeholder"
+placeholder: "%statistic_deaths%"
+title: "TOP DEATHS"
+subtitle: "&7Most Fallen Warriors"
+title-color: "#E62228"
+value-color: "#FFD263"
+header-icon: ""
+header-item: "SKELETON_SKULL"
+header-item-scale: 1.0
+header-item-yaw: 10.0
+header-item-pitch: 4.0
+header-item-roll: 0.0
+icon: "<white><head:MHF_Skeleton></white>"
+icon-width: 10
+format: "number"
+value-suffix: ""
+sorting: "descending"
+minimum-value: 0.0
+duration-seconds: 15
+theme:
+  preset: "crimson"

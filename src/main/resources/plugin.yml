@@ -1,0 +1,70 @@
+name: HoloStats
+version: '${version}'
+main: dev.holostats.HoloStatsPlugin
+api-version: '1.21'
+folia-supported: true
+description: Skibidi
+authors: [ EstrelarKUN ]
+depend:
+  - packetevents
+softdepend:
+  - PlaceholderAPI
+  - Vault
+  - Nexo
+  - ItemsAdder
+  - CraftEngine
+permissions:
+  holostats.use:
+    description: Allows opening 3D stats holograms with /stats and /stats2
+    default: true
+  holostats.others:
+    description: Allows inspecting other online or offline players with /stats <player>
+    default: true
+  holostats.admin:
+    description: Grants access to /holostats, /leaderboards, and /holo editor
+    default: op
+    children:
+      holostats.editor: true
+  holostats.editor:
+    description: Grants access to the Dialog Studio Editor and all editor sections
+    default: op
+    children:
+      holostats.editor.presets: true
+      holostats.editor.themes: true
+      holostats.editor.leaderboards: true
+      holostats.editor.stations: true
+      holostats.editor.scenes: true
+      holostats.editor.settings: true
+      holostats.editor.messages: true
+      holostats.editor.sounds: true
+      holostats.editor.raw: true
+  holostats.editor.presets:
+    description: Edit presets and 3D elements
+    default: op
+  holostats.editor.themes:
+    description: Edit themes and color palettes
+    default: op
+  holostats.editor.leaderboards:
+    description: Edit 3D leaderboards and displays
+    default: op
+  holostats.editor.stations:
+    description: Edit fixed lobby stations
+    default: op
+  holostats.editor.scenes:
+    description: Edit multi-slide scenes
+    default: op
+  holostats.editor.settings:
+    description: Edit general settings and animation config
+    default: op
+  holostats.editor.messages:
+    description: Edit messages.yml
+    default: op
+  holostats.editor.sounds:
+    description: Edit sounds in-game
+    default: op
+  holostats.editor.raw:
+    description: Browse and edit raw YAML files in-game
+    default: op
+  holostats.bypass.cooldown:
+    description: Bypasses command cooldown on /stats :P
+    default: op

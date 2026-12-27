@@ -1,0 +1,20 @@
+[Unit]
+Description=Somesshi
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/github-status-bot
+EnvironmentFile=/opt/github-status-bot/.env
+ExecStart=/usr/bin/node /opt/github-status-bot/server.mjs
+Restart=always
+RestartSec=3
+User=www-data
+Group=www-data
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

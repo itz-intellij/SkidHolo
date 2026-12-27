@@ -1,0 +1,369 @@
+config-version: 1
+id: "profile"
+display-name: "WildPvP Profile"
+allow-everyone: true
+theme-overrides:
+  accent: "#2D9CFF"
+
+elements:
+  header_name:
+    type: text
+    wave: 1
+    offset: { x: 0.0, y: 2.86, z: 0.02 }
+    yaw-angle: 0.0
+    scale: 1.45
+    line-width: 280
+    shadow: true
+    background: "#00000000"
+    text: "<gradient:#FFFFFF:#38B6FF><bold>%player_name%</bold></gradient>"
+    enter: fade
+    exit: mirror
+    enter-delay: 0
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  header_status:
+    type: text
+    wave: 1
+    offset: { x: 0.0, y: 2.52, z: 0.02 }
+    yaw-angle: 0.0
+    scale: 0.78
+    line-width: 280
+    shadow: true
+    background: "#00000000"
+    text: "%holostats_status_badge% <#5A6678>|</#5A6678> <#38B6FF><bold>%timeframe_label%</bold></#38B6FF>"
+    enter: fade
+    exit: mirror
+    enter-delay: 0
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  header_profile_tag:
+    type: text
+    wave: 2
+    offset: { x: 0.0, y: 2.12, z: 0.02 }
+    yaw-angle: 0.0
+    scale: 0.68
+    line-width: 240
+    shadow: true
+    background: "#00000000"
+    text: "<#38B6FF>⚡ WILDPVP PROFILE</#38B6FF>"
+    enter: fade
+    exit: mirror
+    enter-delay: 1
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  statue:
+    type: statue
+    wave: 2
+    offset: { x: 0.0, y: 0.24, z: 0.0 }
+    yaw-angle: 0.0
+    scale: 1.0
+    look-at-viewer: true
+    spin-speed: 0.0
+    equipment:
+      helmet: ""
+      chestplate: ""
+      leggings: ""
+      boots: ""
+      main-hand: ""
+      off-hand: ""
+
+  pedestal:
+    type: pedestal
+    wave: 2
+    offset: { x: 0.0, y: 0.16, z: 0.0 }
+    yaw-angle: 0.0
+    width: 0.86
+    height: 0.09
+    depth: 0.80
+    stripe-color: "#2D9CFF"
+    flat-bar: true
+    label: ""
+    enter: rise
+    exit: mirror
+    enter-delay: 2
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  card_kills:
+    type: card
+    wave: 3
+    offset: { x: -1.96, y: 2.10, z: 0.28 }
+    yaw-angle: 19.0
+    width: 1.54
+    height: 0.60
+    title: "KILLS"
+    title-icon: "⚔ "
+    accent-color: "#D888C8"
+    background: "#F2111620"
+    hover-background: "#F2182232"
+    border-enabled: true
+    border-color: "#FF2D9CFF"
+    border-thickness: 0.042
+    side-bar-enabled: true
+    side-bar-color: "#FF2D9CFF"
+    side-bar-width: 0.055
+    side-bar-gap: 0.14
+    side-bar-side: "left"
+    icon:
+      enabled: false
+    value: "%statistic_player_kills%"
+    values:
+      alltime: "%holostats_profile_kills_alltime%"
+      monthly: "%holostats_profile_kills_monthly%"
+      weekly: "%holostats_profile_kills_weekly%"
+      daily: "%holostats_profile_kills_daily%"
+    enter: slide-left
+    exit: mirror
+    enter-delay: 2
+    enter-ticks: 9
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  card_deaths:
+    type: card
+    wave: 3
+    offset: { x: -1.96, y: 1.38, z: 0.28 }
+    yaw-angle: 19.0
+    width: 1.54
+    height: 0.60
+    title: "DEATHS"
+    title-icon: "☠ "
+    accent-color: "#E62828"
+    background: "#F2111620"
+    hover-background: "#F2261418"
+    border-enabled: true
+    border-color: "#FFE61919"
+    border-thickness: 0.042
+    side-bar-enabled: true
+    side-bar-color: "#FFE61919"
+    side-bar-width: 0.055
+    side-bar-gap: 0.14
+    side-bar-side: "left"
+    icon:
+      enabled: false
+    value: "%statistic_deaths%"
+    values:
+      alltime: "%holostats_profile_deaths_alltime%"
+      monthly: "%holostats_profile_deaths_monthly%"
+      weekly: "%holostats_profile_deaths_weekly%"
+      daily: "%holostats_profile_deaths_daily%"
+    enter: slide-left
+    exit: mirror
+    enter-delay: 3
+    enter-ticks: 9
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  card_kd:
+    type: card
+    wave: 3
+    offset: { x: -1.96, y: 0.66, z: 0.28 }
+    yaw-angle: 19.0
+    width: 1.54
+    height: 0.60
+    title: "K/D RATIO"
+    title-icon: "⚖ "
+    accent-color: "#D888C8"
+    background: "#F2111620"
+    hover-background: "#F2182232"
+    border-enabled: true
+    border-color: "#FF2D9CFF"
+    border-thickness: 0.042
+    side-bar-enabled: true
+    side-bar-color: "#FF2D9CFF"
+    side-bar-width: 0.055
+    side-bar-gap: 0.14
+    side-bar-side: "left"
+    icon:
+      enabled: false
+    value: "%holostats_kdr%"
+    values:
+      alltime: "%holostats_profile_kdr_alltime%"
+      monthly: "%holostats_profile_kdr_monthly%"
+      weekly: "%holostats_profile_kdr_weekly%"
+      daily: "%holostats_profile_kdr_daily%"
+    enter: slide-left
+    exit: mirror
+    enter-delay: 4
+    enter-ticks: 9
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  card_streak:
+    type: card
+    wave: 3
+    offset: { x: 2.04, y: 2.10, z: 0.28 }
+    yaw-angle: -19.0
+    width: 1.54
+    height: 0.60
+    title: "STREAK"
+    title-icon: "🔥 "
+    accent-color: "#E078B8"
+    background: "#F2111620"
+    hover-background: "#F2182232"
+    border-enabled: true
+    border-color: "#FF2D9CFF"
+    border-thickness: 0.042
+    side-bar-enabled: true
+    side-bar-color: "#FF2D9CFF"
+    side-bar-width: 0.055
+    side-bar-gap: 0.14
+    side-bar-side: "left"
+    icon:
+      enabled: false
+    value: "%holostats_streak%"
+    values:
+      alltime: "%holostats_profile_streak_alltime%"
+      monthly: "%holostats_profile_streak_monthly%"
+      weekly: "%holostats_profile_streak_weekly%"
+      daily: "%holostats_profile_streak_daily%"
+    enter: slide-right
+    exit: mirror
+    enter-delay: 2
+    enter-ticks: 9
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  card_best_streak:
+    type: card
+    wave: 3
+    offset: { x: 2.04, y: 1.38, z: 0.28 }
+    yaw-angle: -19.0
+    width: 1.54
+    height: 0.60
+    title: "BEST STREAK"
+    title-icon: "🏆 "
+    accent-color: "#D888C8"
+    background: "#F2111620"
+    hover-background: "#F2182232"
+    border-enabled: true
+    border-color: "#FF2D9CFF"
+    border-thickness: 0.042
+    side-bar-enabled: true
+    side-bar-color: "#FF2D9CFF"
+    side-bar-width: 0.055
+    side-bar-gap: 0.14
+    side-bar-side: "left"
+    icon:
+      enabled: false
+    value: "%holostats_best_streak%"
+    values:
+      alltime: "%holostats_profile_best_streak_alltime%"
+      monthly: "%holostats_profile_best_streak_monthly%"
+      weekly: "%holostats_profile_best_streak_weekly%"
+      daily: "%holostats_profile_best_streak_daily%"
+    enter: slide-right
+    exit: mirror
+    enter-delay: 3
+    enter-ticks: 9
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  card_tokens:
+    type: card
+    wave: 3
+    offset: { x: 2.04, y: 0.66, z: 0.28 }
+    yaw-angle: -19.0
+    width: 1.54
+    height: 0.60
+    title: "TOKENS"
+    title-icon: "♦ "
+    accent-color: "#28E83C"
+    background: "#F2111620"
+    hover-background: "#F2122618"
+    border-enabled: true
+    border-color: "#FF14E626"
+    border-thickness: 0.042
+    side-bar-enabled: true
+    side-bar-color: "#FF14E626"
+    side-bar-width: 0.055
+    side-bar-gap: 0.14
+    side-bar-side: "left"
+    icon:
+      enabled: false
+    value: "%holostats_tokens%"
+    values:
+      alltime: "%holostats_profile_tokens_alltime%"
+      monthly: "%holostats_profile_tokens_monthly%"
+      weekly: "%holostats_profile_tokens_weekly%"
+      daily: "%holostats_profile_tokens_daily%"
+    enter: slide-right
+    exit: mirror
+    enter-delay: 4
+    enter-ticks: 9
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  timeframe_tabs:
+    type: tab_bar
+    wave: 4
+    offset: { x: 0.0, y: 0.04, z: 0.42 }
+    yaw-angle: 0.0
+    style: "pill"
+    spacing: 1.18
+    arc-depth: 0.18
+    curve-yaw: 16.0
+    pill-width: 0.96
+    pill-height: 0.30
+    active-bg: "#F22D9CFF"
+    inactive-bg: "#EE131922"
+    hover-bg: "#EE1D2A3A"
+    active-text-color: "#0A1420"
+    inactive-text-color: "#8E98A8"
+    active-prefix: "✓ "
+    inactive-prefix: "✦ "
+    default-tab: "alltime"
+    enter: rise
+    exit: mirror
+    enter-delay: 5
+    enter-ticks: 8
+    switch: fade
+    switch-ticks: 6
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+    tabs:
+      alltime:
+        label: "ALL TIME"
+        subtitle: "All Time"
+        material: "NETHER_STAR"
+      monthly:
+        label: "MONTHLY"
+        subtitle: "This Month"
+        material: "RECOVERY_COMPASS"
+      weekly:
+        label: "WEEKLY"
+        subtitle: "This Week"
+        material: "CLOCK"
+      daily:
+        label: "DAILY"
+        subtitle: "Today"
+        material: "SUNFLOWER"

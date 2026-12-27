@@ -1,0 +1,24 @@
+config-version: 1
+enabled: true
+source: "statistic"
+statistic: "mob_kills"
+placeholder: "%statistic_mob_kills%"
+title: "TOP MOB KILLS"
+subtitle: "&7PvE Hunter Leaders"
+title-color: "#C084FC"
+value-color: "#F3E8FF"
+header-icon: ""
+header-item: "BOW"
+header-item-scale: 1.0
+header-item-yaw: 10.0
+header-item-pitch: 4.0
+header-item-roll: 0.0
+icon: "<sprite:items:item/bow>"
+icon-width: 10
+format: "number"
+value-suffix: ""
+sorting: "descending"
+minimum-value: 0.0
+duration-seconds: 15
+theme:
+  preset: "violet-reign"

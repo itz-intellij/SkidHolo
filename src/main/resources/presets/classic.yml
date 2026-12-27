@@ -1,0 +1,377 @@
+config-version: 1
+id: "classic"
+display-name: "Classic"
+allow-everyone: true
+theme-overrides: {}
+
+elements:
+  header_frame:
+    type: panel
+    wave: 1
+    offset: { x: 0.0, y: 2.78, z: 0.0 }
+    yaw-angle: 0.0
+    width: 5.55
+    height: 0.42
+    outer-color: "#EE0B0B10"
+    inner-color: "#EE101117"
+    top-stripe: false
+    checkerboard: false
+    enter: fade
+    exit: mirror
+    enter-delay: 0
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+    lines: []
+
+  title:
+    type: text
+    wave: 1
+    offset: { x: -0.10, y: 2.78, z: 0.025 }
+    yaw-angle: 0.0
+    scale: 1.15
+    line-width: 300
+    shadow: true
+    background: "#00000000"
+    text: "<{accent}><bold>STATS</bold></{accent}> <#666666>/</#666666> <white><bold>%player_name%</bold></white>"
+    enter: fade
+    exit: mirror
+    enter-delay: 0
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  close:
+    type: button
+    wave: 1
+    offset: { x: 2.52, y: 2.78, z: 0.03 }
+    yaw-angle: 0.0
+    width: 0.36
+    height: 0.36
+    scale: 1.15
+    label: "<#CCCCCC>×</#CCCCCC>"
+    hover-label: "<{accent}><bold>×</bold></{accent}>"
+    background: "#00000000"
+    hover-background: "#44E62228"
+    action: "[close]"
+    enter: pop
+    exit: mirror
+    enter-delay: 1
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  statue:
+    type: statue
+    wave: 2
+    offset: { x: 0.0, y: 0.34, z: 0.0 }
+    yaw-angle: 0.0
+    scale: 1.0
+    look-at-viewer: true
+    spin-speed: 0.0
+    equipment:
+      helmet: ""
+      chestplate: ""
+      leggings: ""
+      boots: ""
+      main-hand: ""
+      off-hand: ""
+
+  player_info_status:
+    type: text
+    wave: 2
+    offset: { x: 0.0, y: 2.40, z: 0.02 }
+    yaw-angle: 0.0
+    scale: 0.85
+    line-width: 220
+    shadow: true
+    background: "#00000000"
+    text: "%holostats_status_badge%"
+    enter: fade
+    exit: mirror
+    enter-delay: 2
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  player_info_playtime:
+    type: text
+    wave: 2
+    offset: { x: 0.0, y: 2.22, z: 0.02 }
+    yaw-angle: 0.0
+    scale: 0.82
+    line-width: 220
+    shadow: true
+    background: "#00000000"
+    text: "<{muted}>Playtime </{muted}><{value}><bold>%statistic_time_played%</bold></{value}>"
+    enter: fade
+    exit: mirror
+    enter-delay: 2
+    enter-ticks: 8
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  pedestal:
+    type: pedestal
+    wave: 2
+    offset: { x: 0.0, y: 0.20, z: 0.0 }
+    yaw-angle: 0.0
+    width: 1.05
+    height: 0.24
+    depth: 0.90
+    base-block: "BLACK_CONCRETE"
+    inner-block: "OBSIDIAN"
+    trim-block: "RED_CONCRETE"
+    glow-block: "REDSTONE_BLOCK"
+    stripe-color: "{accent}"
+    flat-bar: true
+    label: "<#CCCCCC>PAGE %page% / %max_page%</#CCCCCC>"
+    hover-label: "<{accent}><bold>PAGE %page% / %max_page%</bold></{accent}>"
+    action: "[page:next:category_carousel]"
+    enter: rise
+    exit: mirror
+    enter-delay: 2
+    enter-ticks: 10
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+
+  overview_panel:
+    type: panel
+    wave: 3
+    offset: { x: -1.78, y: 1.48, z: 0.26 }
+    yaw-angle: 20.0
+    width: 1.88
+    height: 2.10
+    outer-color: "#EE08080C"
+    inner-color: "#EE101117"
+    top-stripe: true
+    stripe-color: "{accent}"
+    checkerboard: false
+    title: "<{accent}><bold>OVERVIEW</bold></{accent}>"
+    enter: slide-left
+    exit: mirror
+    enter-delay: 4
+    enter-ticks: 10
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+    lines:
+      - text: "<{accent}><bold>OVERVIEW</bold></{accent}>"
+        y-offset: 0.78
+        z-offset: 0.03
+        scale: 1.05
+      - text: "<#6AD8D8>KILLS</#6AD8D8>"
+        y-offset: 0.44
+        z-offset: 0.03
+        scale: 0.76
+      - text: "<white><bold>%statistic_player_kills%</bold></white>"
+        y-offset: 0.27
+        z-offset: 0.03
+        scale: 1.08
+      - text: "<#6AD8D8>DEATHS</#6AD8D8>"
+        y-offset: -0.02
+        z-offset: 0.03
+        scale: 0.76
+      - text: "<white><bold>%statistic_deaths%</bold></white>"
+        y-offset: -0.19
+        z-offset: 0.03
+        scale: 1.08
+      - text: "<#6AD8D8>DAMAGE DEALT</#6AD8D8>"
+        y-offset: -0.46
+        z-offset: 0.03
+        scale: 0.74
+      - text: "<white><bold>%statistic_damage_dealt%</bold></white>"
+        y-offset: -0.63
+        z-offset: 0.03
+        scale: 1.02
+      - text: "<#6AD8D8>DAMAGE TAKEN</#6AD8D8>"
+        y-offset: -0.84
+        z-offset: 0.03
+        scale: 0.74
+      - text: "<white><bold>%statistic_damage_taken%</bold></white>"
+        y-offset: -0.99
+        z-offset: 0.03
+        scale: 1.02
+    selected-view-lines: []
+
+  details_panel:
+    type: panel
+    wave: 3
+    offset: { x: 1.78, y: 1.48, z: 0.26 }
+    yaw-angle: -20.0
+    width: 1.88
+    height: 2.10
+    outer-color: "#EE08080C"
+    inner-color: "#EE101117"
+    top-stripe: true
+    stripe-color: "{accent}"
+    checkerboard: false
+    title: "<{accent}><bold>TOTAL STATS</bold></{accent}>"
+    selected-title: "<{accent}><bold>%category_name%</bold></{accent}>"
+    enter: slide-right
+    exit: mirror
+    enter-delay: 4
+    enter-ticks: 10
+    motion:
+      preset: none
+    motion-speed: 1.0
+    motion-amount: 1.0
+    lines:
+      - text: "<{accent}><bold>TOTAL STATS</bold></{accent}>"
+        y-offset: 0.78
+        z-offset: 0.03
+        scale: 1.05
+      - text: "<#6AD8D8>COMBAT SUMMARY</#6AD8D8>"
+        y-offset: 0.34
+        z-offset: 0.03
+        scale: 0.76
+      - text: "<white><bold>%statistic_player_kills%</bold></white> <#AAAAAA>Kills /</#AAAAAA> <white><bold>%statistic_deaths%</bold></white> <#AAAAAA>Deaths</#AAAAAA>"
+        y-offset: 0.14
+        z-offset: 0.03
+        scale: 0.85
+      - text: "<#6AD8D8>EXPERIENCE</#6AD8D8>"
+        y-offset: -0.22
+        z-offset: 0.03
+        scale: 0.76
+      - text: "<white><bold>%statistic_time_played%</bold></white> <#AAAAAA>Active</#AAAAAA>"
+        y-offset: -0.42
+        z-offset: 0.03
+        scale: 0.88
+      - text: "<#6AD8D8>SELECT A MODE</#6AD8D8>"
+        y-offset: -0.74
+        z-offset: 0.03
+        scale: 0.76
+      - text: "<#AAAAAA>Click any kit below for details</#AAAAAA>"
+        y-offset: -0.92
+        z-offset: 0.03
+        scale: 0.68
+    selected-view-lines:
+      - text: "<{accent}><bold>%category_name%</bold></{accent}>"
+        y-offset: 0.78
+        z-offset: 0.03
+        scale: 1.05
+      - text: "<#6AD8D8>MATCHES</#6AD8D8>"
+        y-offset: 0.38
+        z-offset: 0.03
+        scale: 0.76
+      - text: "<white><bold>%holostats_kit_matches%</bold></white>"
+        y-offset: 0.18
+        z-offset: 0.03
+        scale: 1.15
+      - text: "<#CCCCCC>W/L: %holostats_kit_wins%/%holostats_kit_losses%</#CCCCCC>"
+        y-offset: 0.00
+        z-offset: 0.03
+        scale: 0.74
+      - text: "<#6AD8D8>COMBAT</#6AD8D8>"
+        y-offset: -0.32
+        z-offset: 0.03
+        scale: 0.76
+      - text: "<white><bold>%holostats_kit_kills%</bold></white> <#AAAAAA>/</#AAAAAA> <white><bold>%holostats_kit_deaths%</bold></white> <#AAAAAA>KD:</#AAAAAA> <white><bold>%holostats_kit_kdr%</bold></white>"
+        y-offset: -0.52
+        z-offset: 0.03
+        scale: 0.82
+      - text: "<#6AD8D8>PERFORMANCE</#6AD8D8>"
+        y-offset: -0.78
+        z-offset: 0.03
+        scale: 0.68
+      - text: "<#AAAAAA>Winrate: </#AAAAAA><white><bold>%holostats_kit_winrate%</bold></white>"
+        y-offset: -0.94
+        z-offset: 0.03
+        scale: 0.84
+    stats:
+      - label: "MATCHES"
+        icon: "⚔"
+        color: "#6AD8D8"
+        value-pattern: "%holostats_kit_matches%"
+        page-values:
+          "*:2": "%holostats_matches%"
+
+  category_carousel:
+    type: carousel
+    wave: 3
+    offset: { x: 0.0, y: 0.28, z: 0.48 }
+    yaw-angle: 0.0
+    max-pages: 2
+    items-per-page: 6
+    split-gap: 1.25
+    item-spacing: 0.62
+    arc-depth: 0.16
+    item-scale: 0.46
+    selected-scale: 0.62
+    show-arrows: false
+    prev-arrow-offset: [-0.82, 0.22, 0.10]
+    next-arrow-offset: [0.82, 0.22, 0.10]
+    arrow-scale: 1.05
+    enter: rise
+    exit: mirror
+    enter-delay: 6
+    enter-ticks: 10
+    switch: slide
+    switch-ticks: 6
+    motion:
+      preset: float
+    motion-speed: 1.0
+    motion-amount: 0.4
+    categories:
+      sword:
+        name: "SWORD"
+        material: "DIAMOND_SWORD"
+        page: 1
+      archery:
+        name: "ARCHERY"
+        material: "BOW"
+        page: 1
+      axe:
+        name: "AXE"
+        material: "NETHERITE_AXE"
+        page: 1
+      nodebuff:
+        name: "NODEBUFF"
+        material: "SPLASH_POTION"
+        page: 1
+      gapple:
+        name: "GAPPLE"
+        material: "GOLDEN_APPLE"
+        page: 1
+      boxing:
+        name: "BOXING"
+        material: "LEATHER_BOOTS"
+        page: 1
+      uhc:
+        name: "UHC"
+        material: "GOLDEN_HEAD"
+        fallback-material: "GOLDEN_APPLE"
+        page: 2
+      pot:
+        name: "POT"
+        material: "POTION"
+        page: 2
+      nethpot:
+        name: "NETHPOT"
+        material: "NETHERITE_HELMET"
+        page: 2
+      smp:
+        name: "SMP"
+        material: "ENDER_PEARL"
+        page: 2
+      crystal:
+        name: "CRYSTAL"
+        material: "END_CRYSTAL"
+        page: 2
+      mace:
+        name: "MACE"
+        material: "MACE"
+        page: 2

@@ -1,0 +1,17 @@
+config-version: 1
+id: "lobby_scene"
+enabled: false
+world: "world"
+x: 0.5
+y: 65.0
+z: 0.5
+yaw: 180.0
+view-distance: 18.0
+target: "viewer"
+slides:
+  - preset: "classic"
+    duration-seconds: 20
+    fade-ticks: 8
+  - preset: "cards"
+    duration-seconds: 20
+    fade-ticks: 8

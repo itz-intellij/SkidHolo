@@ -1,0 +1,197 @@
+config-version: 3
+
+general:
+  default-preset: "profile"
+
+  demo-mode: false
+
+  command-cooldown-seconds: 3
+
+  click-cooldown-ticks: 6
+
+  disabled-worlds: []
+
+  spawn-distance: 3.65
+
+  spawn-height-offset: 0.05
+
+  lock-pitch: true
+
+  auto-close-distance: 11.5
+
+  station-view-distance: 16.0
+
+  station-target-refresh-seconds: 30
+
+  tick-interval: 2
+
+  placeholder-refresh-ticks: 60
+
+  interpolation-ticks: 4
+
+  raycast-max-distance: 8.5
+
+  brightness-block: 15
+  brightness-sky: 15
+
+  left-click-activates: true
+  right-click-activates: true
+
+  dismiss-grace-seconds: 5.0
+
+commands:
+  stats:
+    name: "stats"
+    aliases: ["pstats", "playerstats"]
+  admin:
+    name: "holostats"
+    aliases: ["hs", "holo"]
+  leaderboards:
+    name: "leaderboards"
+    aliases: ["leaderboard", "lb", "hololb", "leaderbords", "topboards"]
+  preset-shortcuts:
+    stats2: "cards"
+    cardstats: "cards"
+    stats3: "profile"
+    profile: "profile"
+
+theme:
+  accent: "#E62228"
+  track: "#34323E"
+  panel-outer: "#FF08080C"
+  panel-inner: "#FF14121C"
+  checker-a: "#FF1B1826"
+  checker-b: "#FF131019"
+  label: "#55FFFF"
+  value: "#FFFFFF"
+  muted: "#AAAAAA"
+
+summon-animation:
+  enabled: true
+  animate-stations: false
+  duration-ticks: 10
+  center-delay-ticks: 2
+  panels-delay-ticks: 4
+  carousel-delay-ticks: 6
+  particles-enabled: false
+  primary-particle: "END_ROD"
+  dust-color: "{accent}"
+  dust-size: 1.15
+  ring-points: 24
+
+sounds:
+  open:              { enabled: true, sound: "BLOCK_BEACON_ACTIVATE",        volume: 0.45, pitch: 1.65 }
+  summon-step:       { enabled: true, sound: "BLOCK_AMETHYST_BLOCK_CHIME",   volume: 0.55, pitch: 1.45 }
+  summon-finish:     { enabled: true, sound: "ENTITY_ENDER_EYE_DEATH",       volume: 0.45, pitch: 1.35 }
+  close:             { enabled: true, sound: "BLOCK_IRON_TRAPDOOR_CLOSE",    volume: 0.55, pitch: 1.25 }
+  hover:             { enabled: true, sound: "UI_BUTTON_CLICK",              volume: 0.18, pitch: 1.85 }
+  select-category:   { enabled: true, sound: "UI_BUTTON_CLICK",              volume: 0.50, pitch: 1.35 }
+  deselect-category: { enabled: true, sound: "UI_BUTTON_CLICK",              volume: 0.45, pitch: 0.95 }
+  page-turn:         { enabled: true, sound: "ITEM_BOOK_PAGE_TURN",          volume: 0.70, pitch: 1.20 }
+  button-click:      { enabled: true, sound: "ENTITY_EXPERIENCE_ORB_PICKUP", volume: 0.65, pitch: 1.30 }
+# got it from codexcore and merge it to save time.................
+placeholder-defaults:
+  "%statistic_player_kills%": "0"
+  "%statistic_deaths%": "0"
+  "%statistic_time_played%": "0m"
+  "%statistic_damage_dealt%": "0"
+  "%statistic_damage_taken%": "0"
+  "%holostats_kdr%": "0.00"
+  "%holostats_wins%": "0"
+  "%holostats_losses%": "0"
+  "%holostats_matches%": "0"
+  "%holostats_winrate%": "0.0%"
+  "%holostats_streak%": "0"
+  "%holostats_best_streak%": "0"
+  "%holostats_tokens%": "0"
+  "%holostats_profile_kills_alltime%": "0"
+  "%holostats_profile_kills_monthly%": "0"
+  "%holostats_profile_kills_weekly%": "0"
+  "%holostats_profile_kills_daily%": "0"
+  "%holostats_profile_deaths_alltime%": "0"
+  "%holostats_profile_deaths_monthly%": "0"
+  "%holostats_profile_deaths_weekly%": "0"
+  "%holostats_profile_deaths_daily%": "0"
+  "%holostats_profile_kdr_alltime%": "0.00"
+  "%holostats_profile_kdr_monthly%": "0.00"
+  "%holostats_profile_kdr_weekly%": "0.00"
+  "%holostats_profile_kdr_daily%": "0.00"
+  "%holostats_profile_streak_alltime%": "0"
+  "%holostats_profile_streak_monthly%": "0"
+  "%holostats_profile_streak_weekly%": "0"
+  "%holostats_profile_streak_daily%": "0"
+  "%holostats_profile_best_streak_alltime%": "0"
+  "%holostats_profile_best_streak_monthly%": "0"
+  "%holostats_profile_best_streak_weekly%": "0"
+  "%holostats_profile_best_streak_daily%": "0"
+  "%holostats_profile_tokens_alltime%": "0"
+  "%holostats_profile_tokens_monthly%": "0"
+  "%holostats_profile_tokens_weekly%": "0"
+  "%holostats_profile_tokens_daily%": "0"
+
+demo-values:
+  "%statistic_player_kills%": "1,428"
+  "%statistic_deaths%": "382"
+  "%statistic_time_played%": "84h 12m"
+  "%statistic_damage_dealt%": "14,890"
+  "%statistic_damage_taken%": "9,420"
+  "%holostats_kdr%": "3.74"
+  "%holostats_wins%": "312"
+  "%holostats_losses%": "104"
+  "%holostats_matches%": "416"
+  "%holostats_winrate%": "75.0%"
+  "%holostats_kit_matches%": "48"
+  "%holostats_kit_wins%": "31"
+  "%holostats_kit_losses%": "17"
+  "%holostats_kit_kills%": "142"
+  "%holostats_kit_deaths%": "68"
+  "%holostats_kit_kdr%": "2.09"
+  "%holostats_kit_winrate%": "64.5%"
+  "%holostats_kills_daily%": "24"
+  "%holostats_deaths_daily%": "9"
+  "%holostats_kdr_daily%": "2.67"
+  "%holostats_wins_daily%": "12"
+  "%holostats_winrate_daily%": "75.0%"
+  "%holostats_matches_daily%": "16"
+  "%holostats_kills_weekly%": "148"
+  "%holostats_deaths_weekly%": "52"
+  "%holostats_kdr_weekly%": "2.85"
+  "%holostats_wins_weekly%": "64"
+  "%holostats_winrate_weekly%": "78.0%"
+  "%holostats_matches_weekly%": "82"
+  "%holostats_kills_monthly%": "584"
+  "%holostats_deaths_monthly%": "196"
+  "%holostats_kdr_monthly%": "2.98"
+  "%holostats_wins_monthly%": "241"
+  "%holostats_winrate_monthly%": "76.5%"
+  "%holostats_matches_monthly%": "315"
+  "%holostats_kills_alltime%": "1,428"
+  "%holostats_deaths_alltime%": "382"
+  "%holostats_kdr_alltime%": "3.74"
+  "%holostats_wins_alltime%": "524"
+  "%holostats_winrate_alltime%": "77.2%"
+  "%holostats_matches_alltime%": "679"
+  "%holostats_profile_kills_alltime%": "18"
+  "%holostats_profile_kills_monthly%": "12"
+  "%holostats_profile_kills_weekly%": "6"
+  "%holostats_profile_kills_daily%": "3"
+  "%holostats_profile_deaths_alltime%": "15"
+  "%holostats_profile_deaths_monthly%": "9"
+  "%holostats_profile_deaths_weekly%": "4"
+  "%holostats_profile_deaths_daily%": "2"
+  "%holostats_profile_kdr_alltime%": "1.20"
+  "%holostats_profile_kdr_monthly%": "1.33"
+  "%holostats_profile_kdr_weekly%": "1.50"
+  "%holostats_profile_kdr_daily%": "1.50"
+  "%holostats_profile_streak_alltime%": "0"
+  "%holostats_profile_streak_monthly%": "0"
+  "%holostats_profile_streak_weekly%": "2"
+  "%holostats_profile_streak_daily%": "1"
+  "%holostats_profile_best_streak_alltime%": "0"
+  "%holostats_profile_best_streak_monthly%": "3"
+  "%holostats_profile_best_streak_weekly%": "2"
+  "%holostats_profile_best_streak_daily%": "1"
+  "%holostats_profile_tokens_alltime%": "0"
+  "%holostats_profile_tokens_monthly%": "0"
+  "%holostats_profile_tokens_weekly%": "0"
+  "%holostats_profile_tokens_daily%": "0"

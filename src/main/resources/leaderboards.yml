@@ -1,0 +1,43 @@
+config-version: 2
+
+leaderboard-settings:
+  cache-seconds: 30
+  excluded-name-prefixes:
+    - "."
+  placeholder-players-per-tick: 200
+  show-empty-filler-rows: true
+
+displays:
+  main:
+    auto-start: false
+    world: "world"
+    x: 0.5
+    y: 70.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+    scale: 1.0
+    view-distance: 32.0
+    rotation:
+      - "top_kills"
+      - "top_deaths"
+      - "top_playtime"
+      - "top_balance"
+      - "top_mobkills"
+    layout:
+      preset: "glass"
+      rows: 10
+      show-medallion: true
+      show-stripes: true
+      show-header: true
+      auto-height: false
+    inspect:
+      mode: "viewer"
+      world: "world"
+      x: 0.5
+      y: 70.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+
+custom-scores: {}

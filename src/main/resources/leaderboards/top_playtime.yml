@@ -1,0 +1,24 @@
+config-version: 1
+enabled: true
+source: "statistic"
+statistic: "play_time"
+placeholder: "%statistic_time_played%"
+title: "TOP PLAYTIME"
+subtitle: "&7Most Active Players"
+title-color: "#FFD263"
+value-color: "#FFD263"
+header-icon: ""
+header-item: "CLOCK"
+header-item-scale: 1.0
+header-item-yaw: 10.0
+header-item-pitch: 4.0
+header-item-roll: 0.0
+icon: "<sprite:items:item/clock_00>"
+icon-width: 10
+format: "time"
+value-suffix: ""
+sorting: "descending"
+minimum-value: 0.0
+duration-seconds: 15
+theme:
+  preset: "royal-gold"
